@@ -89,3 +89,19 @@ Kept:
 
 - **Rejected assistant's outdated initial toolchain pins (`dc2eafd`):** The assistant initially copied older version ranges (`eslint@^9.17.0`, `prettier@^3.4.0`, `typescript@^5.7.3`, `@types/node@^22.13.0`, and `actions/checkout@v4` / `actions/setup-node@v4`), triggering `npm warn deprecated eslint@9.39.5` locally and GitHub Actions Node 20 runner deprecation warnings on CI Run `44260319095`. We caught the stale versions, queried `npm view` and GitHub releases directly, and replaced them with ESLint 10, Prettier 3.10, TypeScript 7, `@types/node` 26, and `@v7` GitHub Actions.
   By hand: Audited npm deprecation and CI runner annotations, ran `npm run format` → `npm run lint` → `npm run typecheck` → `npm test` → `npm run scan` → `npm run verify:claims` in strict order, and verified CI green on GitHub.
+
+---
+
+## Entry 6 · 2026-12-02 — Auditing the presentation deck, migrating to Vietnamese sans-serif typography, and aligning submission docs
+
+Tool: Antigravity (Gemini)
+Asked for: Audit the Seminar E1 presentation and documentation, set the Vietnamese deck as the primary `slides.pdf` using a clean sans-serif font, assign presentation ownership to `23120256` (Trần Đại Hiệp), and produce a recorded-talk script.
+Kept:
+
+- The 10-slide 16:9 Swiss Paper & Ink layout, color palette, `results/summary.json` data figures, and automated `npm run verify:claims` guardrails.
+  Changed:
+- Promoted the Vietnamese deck to [`slides/slides.html`](slides/slides.html) → [`slides.pdf`](slides.pdf) (keeping English as [`slides/slides-en.html`](slides/slides-en.html) → [`slides-en.pdf`](slides-en.pdf)) and updated [`scripts/build-slides.js`](scripts/build-slides.js), [`scripts/verify-claims.js`](scripts/verify-claims.js), and [`.prettierignore`](.prettierignore).
+- Updated [`TALK.md`](TALK.md), [`docs/TALK_NOTES.md`](docs/TALK_NOTES.md), [`README.md`](README.md), and [`SELF_ASSESSMENT_REPORT.md`](SELF_ASSESSMENT_REPORT.md) to reflect single-presenter recording ownership (`23120256`), accurate `Entry 1`–`Entry 6` count, and an honest Criterion 4 calibration (`11 / 15`).
+  Rejected:
+- **Rejected serif `Fraunces` headings, monospace Vietnamese UI labels, and slide translation/factual defects caught on audit:** Replaced serif `Fraunces` and monospace `.kicker`/`.eyebrow`/`th`/`.footbar` with `Be Vietnam Pro` sans-serif (reserving `JetBrains Mono` strictly for code/CLI/wire headers); replaced the RFC 9421 §6.8-prohibited `keyid="poqkLGi..."` example prefix on Slide 2 with `keyid="4f8K9zQ..."` and prevented mid-token wrapping; fixed Vietnamese technical-translation defects (`bảng tĩnh` → `bảng động` for HPACK/QPACK dynamic tables on Slide 7, `cặp khóa` → `ràng buộc (URL, keyid)` on Slide 2, `gộp kết nối` → `gộp truy vấn đồng thời` on Slide 6, plus accurate terminology across Slides 1–9 and `docs/TALK_NOTES.md`); clarified Slide 6 cache-hit wording (`413+` total signed checks) and Slide 7 pairwise CPU delta (`+127.0 µs/req`); aligned Slide 8 and `REPORT.md` to exact `0.221 ms (p50)`; and fixed Slide 10's threshold (`> 3,400 req/s/core`) and missing `cd awad-web-bot-auth &&` in the reproduction command.
+  By hand: Decided presentation language (Vietnamese), single-presenter recording format (`23120256`), `Be Vietnam Pro` + `JetBrains Mono` font pairing, and visually inspected all 10 rendered PDF pages.

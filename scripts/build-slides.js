@@ -11,8 +11,8 @@ const DECKS = [
     pdfPath: path.join(ROOT_DIR, 'slides.pdf')
   },
   {
-    htmlPath: path.join(ROOT_DIR, 'slides', 'slides-vi.html'),
-    pdfPath: path.join(ROOT_DIR, 'slides-vi.pdf')
+    htmlPath: path.join(ROOT_DIR, 'slides', 'slides-en.html'),
+    pdfPath: path.join(ROOT_DIR, 'slides-en.pdf')
   }
 ];
 
@@ -41,7 +41,7 @@ for (const deck of DECKS) {
     [
       '--headless',
       '--disable-gpu',
-      '--virtual-time-budget=3000',
+      '--virtual-time-budget=6000',
       '--no-pdf-header-footer',
       `--print-to-pdf=${deck.pdfPath}`,
       fileUrl

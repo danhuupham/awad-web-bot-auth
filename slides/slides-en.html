@@ -1,15 +1,15 @@
 <!doctype html>
-<html lang="vi">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>CSC13114 Seminar E1 — Web Bot Auth (RFC 9421) · Bản Tiếng Việt</title>
+    <title>CSC13114 Seminar E1 — Web Bot Auth (RFC 9421) · English Backup</title>
 
-    <!-- Editorial + Swiss Typography (Google Fonts; full Vietnamese diacritic support) -->
+    <!-- Sans-serif & Monospace Typography (Google Fonts; full Vietnamese diacritic support) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=JetBrains+Mono:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
 
@@ -39,10 +39,10 @@
         --accent-amber: #b45309;
         --accent-amber-soft: #fef7ed;
 
-        --font-display: 'Fraunces', Georgia, serif;
-        --font-kpi: 'Archivo', sans-serif;
-        --font-body: 'Plus Jakarta Sans', sans-serif;
-        --font-mono: 'JetBrains Mono', monospace;
+        --font-display: 'Be Vietnam Pro', 'Segoe UI', system-ui, -apple-system, sans-serif;
+        --font-kpi: 'Be Vietnam Pro', 'Segoe UI', system-ui, -apple-system, sans-serif;
+        --font-body: 'Be Vietnam Pro', 'Segoe UI', system-ui, -apple-system, sans-serif;
+        --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace;
 
         --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
         --duration-normal: 0.55s;
@@ -301,7 +301,7 @@
       .slide-frame {
         width: 1920px;
         height: 1080px;
-        padding: 56px 84px 46px 84px;
+        padding: 58px 84px 48px 84px;
         display: flex;
         flex-direction: column;
         justify-content: space-between;
@@ -311,11 +311,12 @@
           radial-gradient(circle at 8% 92%, rgba(200, 50, 24, 0.045) 0%, transparent 32%);
       }
 
+      /* Top Swiss index bar */
       .masthead {
         display: flex;
         justify-content: space-between;
         align-items: center;
-        padding-bottom: 18px;
+        padding-bottom: 20px;
         border-bottom: 2px solid var(--ink-primary);
       }
 
@@ -334,14 +335,15 @@
         padding: 6px 14px;
         border-radius: 4px;
         letter-spacing: 0.04em;
+        font-variant-numeric: tabular-nums;
       }
 
       .kicker {
-        font-family: var(--font-mono);
+        font-family: var(--font-body);
         font-size: 18px;
-        font-weight: 600;
+        font-weight: 700;
         text-transform: uppercase;
-        letter-spacing: 0.06em;
+        letter-spacing: 0.05em;
         color: var(--ink-secondary);
       }
 
@@ -355,10 +357,11 @@
         border-radius: 999px;
       }
 
+      /* Typography */
       h1 {
         font-family: var(--font-display);
-        font-size: 60px;
-        line-height: 1.15;
+        font-size: 56px;
+        line-height: 1.18;
         font-weight: 800;
         letter-spacing: -0.02em;
         color: var(--ink-primary);
@@ -366,9 +369,9 @@
 
       h2 {
         font-family: var(--font-display);
-        font-size: 45px;
-        line-height: 1.18;
-        font-weight: 700;
+        font-size: 42px;
+        line-height: 1.2;
+        font-weight: 800;
         letter-spacing: -0.015em;
         color: var(--ink-primary);
         margin-bottom: 22px;
@@ -376,18 +379,18 @@
 
       h3 {
         font-family: var(--font-body);
-        font-size: 24px;
+        font-size: 25px;
         font-weight: 700;
         color: var(--ink-primary);
         margin-bottom: 12px;
       }
 
       .eyebrow {
-        font-family: var(--font-mono);
+        font-family: var(--font-body);
         font-size: 16px;
         font-weight: 700;
         text-transform: uppercase;
-        letter-spacing: 0.06em;
+        letter-spacing: 0.05em;
         margin-bottom: 8px;
         display: block;
       }
@@ -405,18 +408,20 @@
         color: var(--accent-amber);
       }
 
+      /* Question Callout */
       .question-callout {
         background: var(--surface-white);
         border: 1.5px solid var(--border-subtle);
         border-left: 8px solid var(--ink-primary);
         border-radius: 10px;
-        padding: 24px 32px;
-        font-size: 27px;
-        line-height: 1.48;
+        padding: 26px 34px;
+        font-size: 29px;
+        line-height: 1.44;
         color: var(--ink-primary);
         box-shadow: 0 8px 28px rgba(20, 20, 19, 0.04);
       }
 
+      /* Grid Helpers */
       .grid-2 {
         display: grid;
         grid-template-columns: 1fr 1fr;
@@ -435,11 +440,12 @@
         gap: 34px;
       }
 
+      /* Cards */
       .panel {
         background: var(--surface-white);
         border: 1.5px solid var(--border-subtle);
         border-radius: 12px;
-        padding: 26px 30px;
+        padding: 28px 32px;
         box-shadow: 0 6px 22px rgba(20, 20, 19, 0.035);
       }
 
@@ -463,32 +469,40 @@
         border-color: rgba(180, 83, 9, 0.32);
       }
 
+      /* Big KPI Numbers */
       .kpi-value {
         font-family: var(--font-kpi);
-        font-size: 52px;
+        font-size: 50px;
         font-weight: 800;
-        line-height: 1.06;
-        letter-spacing: -0.02em;
+        line-height: 1.08;
+        letter-spacing: -0.025em;
+        font-variant-numeric: tabular-nums;
         margin: 8px 0 10px 0;
       }
 
       .kpi-caption {
         font-size: 21px;
-        line-height: 1.45;
+        line-height: 1.42;
         color: var(--ink-secondary);
       }
 
+      /* Lists */
       ul {
         padding-left: 28px;
       }
 
       li {
-        font-size: 23px;
-        line-height: 1.48;
+        font-size: 24px;
+        line-height: 1.46;
         color: var(--ink-primary);
         margin-bottom: 12px;
       }
 
+      li strong {
+        color: var(--ink-primary);
+      }
+
+      /* Inline Code & Editorial Code Blocks */
       code,
       pre {
         font-family: var(--font-mono);
@@ -502,6 +516,12 @@
         font-size: 0.88em;
         font-weight: 600;
         color: #1e293b;
+        white-space: nowrap;
+      }
+
+      .wrap-code {
+        white-space: normal;
+        overflow-wrap: anywhere;
       }
 
       .code-sheet {
@@ -517,6 +537,7 @@
         white-space: pre-wrap;
       }
 
+      /* Tables */
       table {
         width: 100%;
         border-collapse: collapse;
@@ -529,19 +550,19 @@
       th {
         background: var(--surface-warm);
         color: var(--ink-primary);
-        font-family: var(--font-mono);
+        font-family: var(--font-body);
         font-size: 17px;
         font-weight: 700;
         text-transform: uppercase;
-        letter-spacing: 0.04em;
+        letter-spacing: 0.03em;
         text-align: left;
-        padding: 13px 20px;
+        padding: 14px 20px;
         border-bottom: 2px solid var(--ink-primary);
       }
 
       td {
-        font-size: 21.5px;
-        line-height: 1.36;
+        font-size: 22px;
+        line-height: 1.35;
         padding: 13px 20px;
         border-bottom: 1px solid var(--border-subtle);
         color: var(--ink-primary);
@@ -557,13 +578,14 @@
         font-weight: 700;
       }
 
+      /* Data Bar Visualizers */
       .bar-group {
         margin-top: 14px;
       }
 
       .bar-row {
         display: grid;
-        grid-template-columns: 260px 1fr 180px;
+        grid-template-columns: 230px 1fr 165px;
         align-items: center;
         gap: 16px;
         margin-bottom: 12px;
@@ -584,28 +606,32 @@
         border-radius: 999px;
       }
 
+      /* Footer */
       .footbar {
         display: flex;
         justify-content: space-between;
         align-items: center;
         padding-top: 16px;
         border-top: 1.5px solid var(--border-subtle);
-        font-family: var(--font-mono);
+        font-family: var(--font-body);
         font-size: 17px;
+        font-weight: 500;
+        letter-spacing: 0.01em;
         color: var(--ink-muted);
       }
     </style>
   </head>
   <body>
+    <!-- Inline Edit Affordance -->
     <div class="edit-hotzone" id="editHotzone"></div>
-    <button class="edit-toggle" id="editToggle" title="Bật/tắt sửa chữ trực tiếp (E)">
-      Sửa nội dung (E)
+    <button class="edit-toggle" id="editToggle" title="Toggle inline text edit (E)">
+      Edit Slide Text (E)
     </button>
 
     <div class="deck-viewport">
       <main class="deck-stage" id="deckStage">
         <!-- ===========================================
-             SLIDE 01 — TIÊU ĐỀ & CÂU HỎI NGHIÊN CỨU
+             SLIDE 01 — TITLE & RESEARCH QUESTION
              =========================================== -->
         <section class="slide active visible">
           <div class="slide-frame">
@@ -614,45 +640,45 @@
                 <span class="slide-num-pill">01</span>
                 <span class="kicker">CSC13114 · Seminar E1 · Agents as Visitors</span>
               </div>
-              <span class="speaker-chip">Trình bày 1 · Phạm Hữu Đan (20120450)</span>
+              <span class="speaker-chip">Presenter · Trần Đại Hiệp (23120256)</span>
             </header>
 
             <div>
-              <h1 class="reveal d1" style="margin-bottom: 22px">
-                Web Bot Auth tại Origin Server:<br />
-                <span class="emerald">Chữ ký số RFC 9421</span> so với IP + User-Agent Allowlist
+              <h1 class="reveal d1" style="margin-bottom: 24px">
+                Web Bot Auth at the Origin:<br />
+                <span class="emerald">RFC 9421 HTTP Message Signatures</span> vs. IP + User-Agent
               </h1>
 
-              <div class="question-callout reveal d2" style="margin-bottom: 26px">
-                <span class="eyebrow cobalt">Câu hỏi nghiên cứu</span>
-                So với kiểm tra <code>User-Agent</code> và dải IP allowlist, việc xác thực chữ ký
-                <strong>RFC 9421 HTTP Message Signatures</strong> (<code>Ed25519</code>) chặn được
-                bao nhiêu phần trăm request bot giả mạo (<code>%</code>) trên tập tải hỗn hợp
-                <code>1,000</code> request trong khi vẫn cho qua các bot hợp lệ có ký số, và làm
-                tăng thêm bao nhiêu độ trễ xác thực <code>p95</code> (<code>ms</code>) cùng chi phí
-                CPU (<code>%</code>) trên mỗi request?
+              <div class="question-callout reveal d2" style="margin-bottom: 28px">
+                <span class="eyebrow cobalt">Research Question</span>
+                Compared with <code>User-Agent</code> and IP allowlist checks, what percentage of
+                spoofed bot requests (<code>%</code>) does
+                <strong>RFC 9421 HTTP Message Signature</strong> verification (<code>Ed25519</code>)
+                reject on a <code>1,000</code>-request mixed workload while accepting valid signed
+                bots, and how much <code>p95</code> verification latency (<code>ms</code>) and CPU
+                overhead (<code>%</code>) does it add per request?
               </div>
 
               <div class="grid-3 reveal d3">
                 <div class="panel panel-emerald">
-                  <span class="eyebrow emerald">Tỷ lệ chặn bot giả mạo</span>
+                  <span class="eyebrow emerald">Spoofed Bot Rejection</span>
                   <div class="kpi-value emerald">20.0% → 100.0%</div>
                   <p class="kpi-caption">
-                    Tăng +80.0 điểm % qua 7 lần chạy lạnh; chấp nhận 100.0% bot hợp lệ có ký số
+                    +80.0 pp gain across 7 cold-reset runs; 100.0% valid signed bots accepted
                   </p>
                 </div>
                 <div class="panel panel-amber">
-                  <span class="eyebrow amber">Độ trễ xác thực p95 tăng thêm</span>
+                  <span class="eyebrow amber">p95 Verify Latency Cost</span>
                   <div class="kpi-value amber">+0.380 ms</div>
                   <p class="kpi-caption">
-                    0.046 ms → 0.421 ms (IQR 0.080 ms); tải JWKS lạnh: 2.822 ms (1 lần/run)
+                    0.046 ms → 0.421 ms (IQR 0.080 ms); cold JWKS fetch: 2.822 ms once/run
                   </p>
                 </div>
                 <div class="panel panel-cobalt">
-                  <span class="eyebrow cobalt">Chi phí CPU &amp; băng thông</span>
+                  <span class="eyebrow cobalt">Origin Active CPU &amp; Wire</span>
                   <div class="kpi-value cobalt">+69.7% CPU</div>
                   <p class="kpi-caption">
-                    170.27 ms → 291.27 ms / 1k reqs (IQR 9.7%); +457 bytes header/request có ký
+                    170.27 ms → 291.27 ms / 1k reqs (IQR 9.7%); +457 bytes headers/signed req
                   </p>
                 </div>
               </div>
@@ -660,130 +686,126 @@
 
             <footer class="footbar">
               <span
-                >Nhóm: 20120450 (Phạm Hữu Đan) · 21120595 (Nguyễn Thành Vinh) · 23120256 (Trần Đại
+                >Team: 20120450 (Phạm Hữu Đan) · 21120595 (Nguyễn Thành Vinh) · 23120256 (Trần Đại
                 Hiệp)</span
               >
-              <span>github.com/danhuupham/awad-web-bot-auth · Trang 01 / 10</span>
+              <span>github.com/danhuupham/awad-web-bot-auth · Slide 01 / 10</span>
             </footer>
           </div>
         </section>
 
         <!-- ===========================================
-             SLIDE 02 — ĐỘNG LỰC & CƠ CHẾ GIAO THỨC
+             SLIDE 02 — PROTOCOL MOTIVATION & WIRE FORMAT
              =========================================== -->
         <section class="slide">
           <div class="slide-frame">
             <header class="masthead">
               <div class="masthead-left">
                 <span class="slide-num-pill">02</span>
-                <span class="kicker">Động lực &amp; Đặc tả Wire Format</span>
+                <span class="kicker">Motivation &amp; Wire Protocol</span>
               </div>
-              <span class="speaker-chip">Trình bày 1 · Phạm Hữu Đan (20120450)</span>
             </header>
 
             <div>
               <h2 class="reveal d1">
-                Vì sao IP + User-Agent thất bại — và Web Bot Auth ký những gì?
+                Why IP + User-Agent Allowlists Break — and What Web Bot Auth Signs
               </h2>
 
-              <div class="grid-2 reveal d2" style="margin-bottom: 24px">
+              <div class="grid-2 reveal d2" style="margin-bottom: 26px">
                 <div class="panel panel-vermilion">
-                  <span class="eyebrow vermilion">Điểm mù của Baseline</span>
-                  <h3>Kiểm tra User-Agent + dải IPv4 CIDR tĩnh</h3>
+                  <span class="eyebrow vermilion">Baseline Failure Mode</span>
+                  <h3>User-Agent + Static IPv4 CIDR Allowlist</h3>
                   <ul>
                     <li>
-                      <code>User-Agent</code> là chuỗi văn bản trần — mọi công cụ cào dữ liệu đều
-                      giả mạo được.
+                      <code>User-Agent</code> is plain text — trivial for any scraper to copy.
                     </li>
                     <li>
-                      Các AI crawler &amp; agent hiện chạy trên hạ tầng cloud dùng chung dải IP
-                      (AWS, GCP, Cloudflare Workers).
+                      Modern AI agents &amp; crawlers run on shared cloud egress subnets (AWS, GCP,
+                      Cloudflare Workers).
                     </li>
                     <li>
-                      Mọi tenant thuê chung subnet <code>203.0.113.0/24</code> đều nghiễm nhiên vượt
-                      qua IP allowlist.
+                      Every co-hosted tenant inside <code>203.0.113.0/24</code> inherits trusted
+                      crawler privileges.
                     </li>
                   </ul>
                 </div>
 
                 <div class="panel panel-emerald">
-                  <span class="eyebrow emerald">Điểm thay đổi duy nhất (Change)</span>
-                  <h3>RFC 9421 + IETF Web Bot Auth (Bản nháp WG -01, 29/10/2026)</h3>
+                  <span class="eyebrow emerald">Single Change Under Study</span>
+                  <h3>RFC 9421 + IETF Web Bot Auth (29 Oct 2026 WG Draft -01)</h3>
                   <ul>
+                    <li>Bot signs each request with its private <code>Ed25519</code> key.</li>
                     <li>
-                      Bot ký số từng request bằng khóa bí mật bất đối xứng <code>Ed25519</code>.
+                      Dictionary <code>Signature-Agent</code> points to HTTPS
+                      <code class="wrap-code">/.well-known/http-message-signatures-directory</code>.
                     </li>
                     <li>
-                      Header <code>Signature-Agent</code> kiểu Dictionary trỏ tới HTTPS
-                      <code>/.well-known/http-message-signatures-directory</code>.
-                    </li>
-                    <li>
-                      Origin đối chiếu chữ ký, cặp khóa <code>(URL, keyid)</code>, thời hạn &amp;
+                      Origin verifies signature, <code>(URL, keyid)</code> binding, window &amp;
                       <code>nonce</code>.
                     </li>
                   </ul>
                 </div>
               </div>
 
-              <pre class="code-sheet reveal d3">
+              <pre class="code-sheet reveal d3" style="font-size: 18px">
 GET /articles/research-1?format=summary HTTP/1.1
 Host: 127.0.0.1:54321
 Signature-Agent: sig1="https://bot-operator.example/.well-known/http-message-signatures-directory"
-Signature-Input: sig1=("@method" "@authority" "@path" "@query" "signature-agent";key="sig1");created=1763450000;expires=1763450300;keyid="poqkLGi...";nonce="legit-0-9a...";tag="web-bot-auth"
+Signature-Input: sig1=("@method" "@authority" "@path" "@query" "signature-agent";key="sig1")
+                 ;created=1763450000;expires=1763450300;keyid="4f8K9zQ...";nonce="legit-0-9a...";tag="web-bot-auth"
 Signature:       sig1=:CGokAoY/FrPpyuzTe1Fb2kLTAH9Idw6qSFd1+D77r1firsMRCxeuLu5e6O+ek3zQgDMAzjiXtLVfqE00xnABCQ==:</pre>
             </div>
 
             <footer class="footbar">
               <span
-                >Đặc tả gốc: IETF RFC 9421 (02/2024) + draft-ietf-webbotauth-httpsig-protocol-01
-                (29/10/2026)</span
+                >Normative specs: IETF RFC 9421 (Feb 2024) +
+                draft-ietf-webbotauth-httpsig-protocol-01 (29 Oct 2026)</span
               >
-              <span>Trang 02 / 10</span>
+              <span>Slide 02 / 10</span>
             </footer>
           </div>
         </section>
 
         <!-- ===========================================
-             SLIDE 03 — THIẾT KẾ THỰC NGHIỆM KIỂM SOÁT
+             SLIDE 03 — CONTROLLED EXPERIMENTAL SETUP
              =========================================== -->
         <section class="slide">
           <div class="slide-frame">
             <header class="masthead">
               <div class="masthead-left">
                 <span class="slide-num-pill">03</span>
-                <span class="kicker">Thiết kế thực nghiệm · Tiêu chí 1</span>
+                <span class="kicker">Experimental Design · Criterion 1</span>
               </div>
-              <span class="speaker-chip">Trình bày 1 · Phạm Hữu Đan (20120450)</span>
             </header>
 
             <div>
               <h2 class="reveal d1">
-                Thiết lập kiểm soát: Giữ cố định mọi biến số trừ một Middleware
+                Controlled Setup: Holding Everything Fixed Except One Middleware
               </h2>
 
               <div class="grid-asymmetric reveal d2">
                 <div class="panel">
-                  <span class="eyebrow cobalt">Các yếu tố giữ cố định tuyệt đối</span>
-                  <h3>Cùng Server, kết nối TLS, tập tải &amp; trạng thái JIT</h3>
+                  <span class="eyebrow cobalt">Invariants Held Fixed</span>
+                  <h3>Identical Server, Transport, Workload &amp; JIT State</h3>
                   <ul>
                     <li>
-                      <strong>Phần cứng &amp; Runtime:</strong> AMD Ryzen 7 4800H (16 luồng, 31.42
-                      GB RAM), Windows 11 x64, Node.js <code>v26.13.1</code> Active LTS.
+                      <strong>Machine &amp; Runtime:</strong> AMD Ryzen 7 4800H (16 cores, 31.42 GB
+                      RAM), Windows 11 x64, Node.js <code>v26.13.1</code> Active LTS.
                     </li>
                     <li>
-                      <strong>Tiến trình Origin cô lập:</strong> Chạy trong tiến trình con riêng
-                      (<code>src/origin-worker.js</code>) qua TLS 1.3 keep-alive (<code
+                      <strong>Isolated Origin Process:</strong> Dedicated child worker
+                      (<code>src/origin-worker.js</code>) over TLS 1.3 keep-alive (<code
                         >concurrency = 16</code
                       >).
                     </li>
                     <li>
-                      <strong>Cùng 1,000 request cố định (<code>seed = 20261118</code>):</strong>
-                      300 người dùng thật, 300 bot ký hợp lệ, 400 request tấn công.
+                      <strong>Seeded 1,000-Request Mix (<code>seed = 20261118</code>):</strong> 300
+                      human browsers, 300 valid signed bots, 400 adversarial requests.
                     </li>
                     <li>
-                      <strong>Kỷ luật xóa cache:</strong> Làm nóng V8 JIT 1,000 req đều nhau; đảo
-                      thứ tự <code>AB / BA</code>; xóa trắng cache JWKS &amp; nonce trước mỗi lần
-                      trong <strong>7 runs</strong>.
+                      <strong>Cold-Cache Discipline:</strong> Equal 1,000-req V8 JIT warm-up;
+                      alternating <code>AB / BA</code> order; full JWKS &amp; nonce wipe before each
+                      of the <strong>7 runs</strong>.
                     </li>
                   </ul>
                 </div>
@@ -792,34 +814,34 @@ Signature:       sig1=:CGokAoY/FrPpyuzTe1Fb2kLTAH9Idw6qSFd1+D77r1firsMRCxeuLu5e6
                   <table>
                     <thead>
                       <tr>
-                        <th>5 Nhóm Tấn Công Bot (400 Reqs)</th>
-                        <th>Số lượng</th>
-                        <th>Dải IP nguồn</th>
+                        <th>Adversarial Slice (400 Reqs)</th>
+                        <th>Reqs</th>
+                        <th>Source CIDR</th>
                       </tr>
                     </thead>
                     <tbody>
                       <tr>
-                        <td>1. Giả UA từ IP bên ngoài</td>
+                        <td>1. Forged UA from external IP</td>
                         <td><strong>80</strong></td>
                         <td><code>198.51.100.x</code></td>
                       </tr>
                       <tr>
-                        <td>2. Giả UA không ký từ chung IP cloud</td>
+                        <td>2. Unsigned forged UA on cloud IP</td>
                         <td><strong>80</strong></td>
                         <td><code>203.0.113.x</code></td>
                       </tr>
                       <tr>
-                        <td>3. Ký bằng khóa từ directory giả mạo</td>
+                        <td>3. Rogue directory Ed25519 key</td>
                         <td><strong>80</strong></td>
                         <td><code>203.0.113.x</code></td>
                       </tr>
                       <tr>
-                        <td>4. Đánh tráo đường dẫn <code>@path</code></td>
+                        <td>4. Cross-path tampered <code>@path</code></td>
                         <td><strong>80</strong></td>
                         <td><code>203.0.113.x</code></td>
                       </tr>
                       <tr>
-                        <td>5. Hết hạn (40) + Phát lại nonce (40)</td>
+                        <td>5. Expired (40) + Nonce replay (40)</td>
                         <td><strong>80</strong></td>
                         <td><code>203.0.113.x</code></td>
                       </tr>
@@ -831,37 +853,35 @@ Signature:       sig1=:CGokAoY/FrPpyuzTe1Fb2kLTAH9Idw6qSFd1+D77r1firsMRCxeuLu5e6
 
             <footer class="footbar">
               <span
-                >Kiểm chứng khớp từng byte với 3 test vector chính thức Phụ lục E.2.1, E.2.2 &amp;
-                E.2.3 của IETF (npm test)</span
+                >Byte-for-byte verified against official IETF Appendix E.2.1, E.2.2 &amp; E.2.3
+                vectors (npm test)</span
               >
-              <span>Trang 03 / 10</span>
+              <span>Slide 03 / 10</span>
             </footer>
           </div>
         </section>
 
         <!-- ===========================================
-             SLIDE 04 — CHẠY LẠI PHÉP ĐO TỰ ĐỘNG
+             SLIDE 04 — RE-RUNNING THE MEASUREMENT
              =========================================== -->
         <section class="slide">
           <div class="slide-frame">
             <header class="masthead">
               <div class="masthead-left">
                 <span class="slide-num-pill">04</span>
-                <span class="kicker">Tái lập phép đo · Tiêu chí 2</span>
+                <span class="kicker">Reproducible Benchmark · Criterion 2</span>
               </div>
-              <span class="speaker-chip">Trình bày 2 · Nguyễn Thành Vinh (21120595)</span>
             </header>
 
             <div>
               <h2 class="reveal d1">
-                Một lệnh duy nhất chạy lại toàn bộ offline: <code>npm run measure</code>
+                One Command Re-Runs Everything Offline: <code>npm run measure</code>
               </h2>
               <p class="kpi-caption reveal d2" style="margin-bottom: 20px; font-size: 24px">
-                Không phụ thuộc thư viện runtime ngoài và tốn <code>$0</code> phí API. Dữ liệu thô
-                của từng lần chạy được lưu vào <code>results/run-01.json</code>–<code
-                  >run-07.json</code
-                >
-                và <code>results/summary.json</code>:
+                Zero external runtime packages and zero paid API keys. Every run writes raw JSON to
+                <code>results/run-01.json</code>–<code>run-07.json</code> and
+                <code>results/summary.json</code> (condensed from
+                <code>results/measure-log.txt</code>):
               </p>
 
               <pre class="code-sheet reveal d3" style="font-size: 16.5px; line-height: 1.62">
@@ -878,102 +898,99 @@ SUMMARY (7 Runs Median): Spoof Reject 20.0% -> 100.0% | Verify p95 +0.380 ms (IQ
 
             <footer class="footbar">
               <span
-                >Cổng kiểm tra CI (npm run verify:claims) tự động đối chiếu mọi con số trên slide
-                &amp; báo cáo với results/summary.json</span
+                >CI quality gate (npm run verify:claims) asserts every slide &amp; report metric
+                against results/summary.json</span
               >
-              <span>Trang 04 / 10</span>
+              <span>Slide 04 / 10</span>
             </footer>
           </div>
         </section>
 
         <!-- ===========================================
-             SLIDE 05 — KẾT QUẢ CHẶN BOT GIẢ MẠO
+             SLIDE 05 — SPOOFED BOT REJECTION BREAKDOWN
              =========================================== -->
         <section class="slide">
           <div class="slide-frame">
             <header class="masthead">
               <div class="masthead-left">
                 <span class="slide-num-pill">05</span>
-                <span class="kicker">Kết quả 1 · Độ chính xác bảo mật</span>
+                <span class="kicker">Finding 1 · Spoofed Bot Rejection</span>
               </div>
-              <span class="speaker-chip">Trình bày 2 · Nguyễn Thành Vinh (21120595)</span>
             </header>
 
             <div>
               <h2 class="reveal d1">
-                Tỷ lệ chặn Bot giả mạo tăng từ <span class="vermilion">20.0%</span> lên
-                <span class="emerald">100.0%</span>
+                Security Accuracy: <span class="vermilion">20.0%</span> →
+                <span class="emerald">100.0%</span> Spoofed Bot Rejection
               </h2>
 
               <div class="reveal d2">
                 <table>
                   <thead>
                     <tr>
-                      <th>Nhóm lưu lượng / Kịch bản tấn công</th>
+                      <th>Traffic Slice / Attack Vector</th>
                       <th>Reqs</th>
                       <th>Baseline (UA + IP CIDR)</th>
                       <th>Change (RFC 9421 Ed25519)</th>
-                      <th>Phản hồi HTTP</th>
+                      <th>HTTP Outcome</th>
                     </tr>
                   </thead>
                   <tbody>
                     <tr>
-                      <td>
-                        <strong>Bot hợp lệ có ký số</strong> (<code>ResearchCrawler/1.0</code>)
-                      </td>
+                      <td><strong>Valid Signed Bot</strong> (<code>ResearchCrawler/1.0</code>)</td>
                       <td>300</td>
-                      <td class="emerald"><strong>100.0%</strong> cho qua (300/300)</td>
-                      <td class="emerald"><strong>100.0%</strong> cho qua (300/300)</td>
-                      <td>0 chặn nhầm</td>
+                      <td class="emerald"><strong>100.0%</strong> accepted (300/300)</td>
+                      <td class="emerald"><strong>100.0%</strong> accepted (300/300)</td>
+                      <td>0 false blocks</td>
                     </tr>
                     <tr>
-                      <td><strong>Trình duyệt người dùng thật</strong></td>
+                      <td><strong>Human Browser Traffic</strong></td>
                       <td>300</td>
-                      <td class="emerald"><strong>100.0%</strong> phục vụ (300/300)</td>
-                      <td class="emerald"><strong>100.0%</strong> phục vụ (300/300)</td>
-                      <td>Bình thường (<code>200</code>)</td>
+                      <td class="emerald"><strong>100.0%</strong> served (300/300)</td>
+                      <td class="emerald"><strong>100.0%</strong> served (300/300)</td>
+                      <td>Unimpeded (<code>200</code>)</td>
                     </tr>
                     <tr>
-                      <td>1. Giả UA từ IP ngoài (<code>198.51.100.x</code>)</td>
+                      <td>1. External IP UA Spoof (<code>198.51.100.x</code>)</td>
                       <td>80</td>
-                      <td class="emerald"><strong>100.0%</strong> chặn (80/80)</td>
-                      <td class="emerald"><strong>100.0%</strong> chặn (80/80)</td>
-                      <td>Cả hai chặn (<code>403</code>)</td>
+                      <td class="emerald"><strong>100.0%</strong> rejected (80/80)</td>
+                      <td class="emerald"><strong>100.0%</strong> rejected (80/80)</td>
+                      <td>Both block (<code>403</code>)</td>
                     </tr>
                     <tr>
-                      <td>2. Giả UA chung dải IP cloud (<code>203.0.113.x</code>)</td>
+                      <td>2. Shared Cloud IP UA Spoof (<code>203.0.113.x</code>)</td>
                       <td>80</td>
-                      <td class="vermilion"><strong>0.0%</strong> chặn (0/80)</td>
-                      <td class="emerald"><strong>100.0%</strong> chặn (80/80)</td>
+                      <td class="vermilion"><strong>0.0%</strong> rejected (0/80)</td>
+                      <td class="emerald"><strong>100.0%</strong> rejected (80/80)</td>
                       <td><code>403</code> + <code>Accept-Signature</code></td>
                     </tr>
                     <tr>
-                      <td>3. Ký bằng khóa từ directory không tin cậy</td>
+                      <td>3. Rogue Directory Ed25519 Signature</td>
                       <td>80</td>
-                      <td class="vermilion"><strong>0.0%</strong> chặn (0/80)</td>
-                      <td class="emerald"><strong>100.0%</strong> chặn (80/80)</td>
-                      <td>Từ chối URL lạ (<code>403</code>)</td>
+                      <td class="vermilion"><strong>0.0%</strong> rejected (0/80)</td>
+                      <td class="emerald"><strong>100.0%</strong> rejected (80/80)</td>
+                      <td>Untrusted URL (<code>403</code>)</td>
                     </tr>
                     <tr>
-                      <td>4. Đánh tráo đường dẫn sau khi ký</td>
+                      <td>4. Cross-Path Tampered Signature</td>
                       <td>80</td>
-                      <td class="vermilion"><strong>0.0%</strong> chặn (0/80)</td>
-                      <td class="emerald"><strong>100.0%</strong> chặn (80/80)</td>
-                      <td>Lệch <code>@path</code> / <code>@query</code> (<code>403</code>)</td>
+                      <td class="vermilion"><strong>0.0%</strong> rejected (0/80)</td>
+                      <td class="emerald"><strong>100.0%</strong> rejected (80/80)</td>
+                      <td><code>@path</code> / <code>@query</code> mismatch (<code>403</code>)</td>
                     </tr>
                     <tr>
-                      <td>5. Chữ ký hết hạn (40) &amp; Phát lại nonce (40)</td>
+                      <td>5. Expired Window (40) &amp; Nonce Replay (40)</td>
                       <td>80</td>
-                      <td class="vermilion"><strong>0.0%</strong> chặn (0/80)</td>
-                      <td class="emerald"><strong>100.0%</strong> chặn (80/80)</td>
-                      <td><code>403</code> hết hạn / <code>429</code> replay</td>
+                      <td class="vermilion"><strong>0.0%</strong> rejected (0/80)</td>
+                      <td class="emerald"><strong>100.0%</strong> rejected (80/80)</td>
+                      <td><code>403</code> expired / <code>429</code> replay</td>
                     </tr>
                     <tr class="summary-row">
-                      <td>Tổng tỷ lệ chặn Bot giả mạo (Trung vị 7 runs)</td>
+                      <td>Total Spoofed Bot Rejection (7-Run Median)</td>
                       <td>400</td>
                       <td class="vermilion">20.0% [20.0..20.0]</td>
                       <td class="emerald">100.0% [100.0..100.0]</td>
-                      <td>+80.0 điểm % (IQR 0.0%)</td>
+                      <td>+80.0 pp (IQR 0.0%)</td>
                     </tr>
                   </tbody>
                 </table>
@@ -982,62 +999,62 @@ SUMMARY (7 Runs Median): Spoof Reject 20.0% -> 100.0% | Verify p95 +0.380 ms (IQ
 
             <footer class="footbar">
               <span
-                >Nguồn: results/summary.json · Nhất quán tuyệt đối trên cả 7 lần chạy (min = max,
-                IQR = 0.0%)</span
+                >Source: results/summary.json · Deterministic across all 7 runs (min = max, IQR =
+                0.0%)</span
               >
-              <span>Trang 05 / 10</span>
+              <span>Slide 05 / 10</span>
             </footer>
           </div>
         </section>
 
         <!-- ===========================================
-             SLIDE 06 — ĐỘ TRỄ XÁC THỰC & TẢI KHÓA JWKS
+             SLIDE 06 — LATENCY & COLD JWKS DISCOVERY
              =========================================== -->
         <section class="slide">
           <div class="slide-frame">
             <header class="masthead">
               <div class="masthead-left">
                 <span class="slide-num-pill">06</span>
-                <span class="kicker">Kết quả 2 · Độ trễ xác thực &amp; Khám phá khóa</span>
+                <span class="kicker">Finding 2 · Verification Latency &amp; Discovery</span>
               </div>
-              <span class="speaker-chip">Trình bày 2 · Nguyễn Thành Vinh (21120595)</span>
             </header>
 
             <div>
               <h2 class="reveal d1">
-                Chi phí độ trễ: Dưới nửa mili-giây khi ấm cache, kiểm soát tốt khi lạnh cache
+                Latency Cost: Sub-Millisecond Steady State, Bounded Cold Discovery
               </h2>
 
-              <div class="grid-3 reveal d2" style="margin-bottom: 24px">
+              <div class="grid-3 reveal d2" style="margin-bottom: 26px">
                 <div class="panel panel-emerald">
-                  <span class="eyebrow emerald">Độ trễ xác thực Bot p50</span>
+                  <span class="eyebrow emerald">Bot Verify p50 (n = 700)</span>
                   <div class="kpi-value emerald">0.221 ms</div>
                   <p class="kpi-caption">
-                    so với Baseline <strong>0.017 ms</strong><br />Khoảng: [0.218..0.267] ms (IQR
-                    0.022 ms)
+                    vs. Baseline <strong>0.017 ms</strong><br />Spread: [0.218..0.267] ms (IQR 0.022
+                    ms)
                   </p>
                 </div>
                 <div class="panel panel-amber">
-                  <span class="eyebrow amber">Độ trễ xác thực Bot p95</span>
+                  <span class="eyebrow amber">Bot Verify p95 (n = 700)</span>
                   <div class="kpi-value amber">0.421 ms</div>
                   <p class="kpi-caption">
-                    so với Baseline <strong>0.046 ms</strong><br />Chênh lệch cặp:
+                    vs. Baseline <strong>0.046 ms</strong><br />Pairwise delta:
                     <strong>+0.380 ms</strong> [0.349..0.468]
                   </p>
                 </div>
                 <div class="panel panel-cobalt">
-                  <span class="eyebrow cobalt">Tải JWKS lạnh (Cache Miss)</span>
+                  <span class="eyebrow cobalt">Cold JWKS Fetch (Cache Miss)</span>
                   <div class="kpi-value cobalt">2.822 ms</div>
                   <p class="kpi-caption">
-                    Khoảng: [2.139..4.248] ms (IQR 0.950 ms)<br />Đúng
-                    <strong>1 lần tải/run</strong>
-                    nhờ coalescing
+                    Spread: [2.139..4.248] ms (IQR 0.950 ms)<br /><strong>1 fetch/run</strong> via
+                    coalescing
                   </p>
                 </div>
               </div>
 
               <div class="panel reveal d3">
-                <h3>So sánh độ trễ &amp; Vai trò của gộp kết nối đồng thời (Phụ lục C.3)</h3>
+                <h3>
+                  Latency Comparison &amp; Why In-Flight Request Coalescing Matters (Appendix C.3)
+                </h3>
                 <div class="bar-group" style="margin-bottom: 14px">
                   <div class="bar-row">
                     <span>Baseline Verify p95</span>
@@ -1057,95 +1074,93 @@ SUMMARY (7 Runs Median): Spoof Reject 20.0% -> 100.0% | Verify p95 +0.380 ms (IQ
                     <span>0.421 ms</span>
                   </div>
                   <div class="bar-row">
-                    <span>Tải JWKS lần đầu</span>
+                    <span>Cold JWKS Discovery</span>
                     <div class="bar-track">
                       <div
                         class="bar-fill"
                         style="width: 100%; background: var(--accent-cobalt)"
                       ></div>
                     </div>
-                    <span>2.822 ms (1 lần)</span>
+                    <span>2.822 ms (once)</span>
                   </div>
                 </div>
                 <p class="kpi-caption">
-                  Khi 16 kết nối đồng thời chạm cache rỗng, <code>DirectoryResolver</code> gộp chúng
-                  thành <strong>1 request HTTPS duy nhất</strong>; 299 request bot tiếp theo đọc
-                  khóa từ RAM. Độ trễ HTTPS đầu-cuối <code>p95</code> tăng từ
-                  <strong>4.600 ms</strong> lên <strong>6.043 ms</strong> (trung vị
-                  <strong>+1.794 ms</strong>).
+                  When 16 concurrent sockets arrive on a cold cache,
+                  <code>DirectoryResolver</code> coalesces them into <strong>1 HTTPS fetch</strong>;
+                  the remaining 299 valid bot requests (plus other signed checks, 413+ cache
+                  hits/run) verify from RAM. End-to-end HTTPS <code>p95</code> rises from
+                  <strong>4.600 ms</strong> to <strong>6.043 ms</strong> (<strong>+1.794 ms</strong>
+                  median delta).
                 </p>
               </div>
             </div>
 
             <footer class="footbar">
               <span
-                >Độ trễ xác thực p95 tính trên toàn bộ 1,000 request (gồm cả người dùng thường):
-                0.042 ms → 0.398 ms (+0.359 ms)</span
+                >All-request verify p95 across entire 1,000-request workload: 0.042 ms → 0.398 ms
+                (+0.359 ms)</span
               >
-              <span>Trang 06 / 10</span>
+              <span>Slide 06 / 10</span>
             </footer>
           </div>
         </section>
 
         <!-- ===========================================
-             SLIDE 07 — CHI PHÍ CPU & BĂNG THÔNG HEADER
+             SLIDE 07 — ORIGIN CPU & WIRE OVERHEAD
              =========================================== -->
         <section class="slide">
           <div class="slide-frame">
             <header class="masthead">
               <div class="masthead-left">
                 <span class="slide-num-pill">07</span>
-                <span class="kicker">Kết quả 3 · Chi phí CPU &amp; Băng thông</span>
+                <span class="kicker">Finding 3 · Origin CPU &amp; Bandwidth Cost</span>
               </div>
-              <span class="speaker-chip">Trình bày 2 · Nguyễn Thành Vinh (21120595)</span>
             </header>
 
             <div>
-              <h2 class="reveal d1">
-                Chi phí tại Origin Server: Mật mã khóa bất đối xứng không miễn phí
-              </h2>
+              <h2 class="reveal d1">Origin CPU &amp; Wire Cost: Asymmetric Crypto Is Not Free</h2>
 
-              <div class="grid-3 reveal d2" style="margin-bottom: 24px">
+              <div class="grid-3 reveal d2" style="margin-bottom: 26px">
                 <div class="panel panel-amber">
                   <span class="eyebrow amber">Origin Active CPU (1k Reqs)</span>
                   <div class="kpi-value amber">+69.7%</div>
                   <p class="kpi-caption">
-                    <strong>170.27 ms → 291.27 ms</strong><br />+127.0 µs/req · Khoảng
-                    [+58.7%..+109.6%], IQR 9.7%
+                    <strong>170.27 ms → 291.27 ms</strong><br />+127.0 µs/req (median pairwise
+                    delta) · Spread [+58.7%..+109.6%], IQR 9.7%
                   </p>
                 </div>
                 <div class="panel panel-vermilion">
-                  <span class="eyebrow vermilion">Thông lượng đỉnh trên 1 nhân</span>
+                  <span class="eyebrow vermilion">Single-Core Peak Throughput</span>
                   <div class="kpi-value vermilion">-37.0%</div>
                   <p class="kpi-caption">
-                    <strong>5,432 → 3,422 req/s</strong><br />Đo độc lập trên tiến trình Origin qua
+                    <strong>5,432 → 3,422 req/s</strong><br />Measured in isolated child worker via
                     libuv ELU
                   </p>
                 </div>
                 <div class="panel panel-cobalt">
-                  <span class="eyebrow cobalt">Kích thước Header tăng thêm</span>
+                  <span class="eyebrow cobalt">Signed Request Header Bytes</span>
                   <div class="kpi-value cobalt">457 bytes</div>
                   <p class="kpi-caption">
                     <code>Signature</code> + <code>Signature-Input</code> +
-                    <code>Signature-Agent</code> trên mỗi request có ký
+                    <code>Signature-Agent</code> per signed request
                   </p>
                 </div>
               </div>
 
               <div class="panel reveal d3">
-                <h3>Hai chi phí kỹ thuật quan trọng rút ra từ thực nghiệm</h3>
+                <h3>Two Engineering Costs Exposed by Our Benchmark</h3>
                 <ul>
                   <li>
-                    <strong>Độ chênh lệch CPU trên luồng chính:</strong> Phép so bitmask CIDR chỉ
-                    mất vài nano-giây; trong khi phân tích Structured Fields + dựng chuỗi cơ sở RFC
-                    9421 + kiểm tra đường cong <code>Ed25519</code> tiêu tốn thêm
-                    <strong>127.0 µs</strong> CPU hoạt động mỗi request.
+                    <strong>Main-Thread CPU Asymmetry:</strong> 32-bit CIDR bitmask checks take
+                    nanoseconds; Structured Field parsing + RFC 9421 base serialization +
+                    <code>Ed25519</code> curve math adds <strong>127.0 µs</strong> of active CPU per
+                    request across the mixed workload.
                   </li>
                   <li>
-                    <strong>Không nén được bằng bảng tĩnh HPACK / QPACK (Phụ lục C.7):</strong> Do
-                    chữ ký thay đổi theo từng đường dẫn và <code>nonce</code>, HTTP/2 và HTTP/3
-                    không thể tái sử dụng chỉ mục cho giá trị <code>Signature</code> — phải truyền
-                    nguyên bytes mỗi lần.
+                    <strong>HPACK / QPACK Header Incompressibility (Appendix C.7):</strong> Because
+                    per-request signatures change with every URL and <code>nonce</code>, HTTP/2 and
+                    HTTP/3 dynamic header tables cannot index <code>Signature</code> — literal bytes
+                    are transmitted every time.
                   </li>
                 </ul>
               </div>
@@ -1153,72 +1168,72 @@ SUMMARY (7 Runs Median): Spoof Reject 20.0% -> 100.0% | Verify p95 +0.380 ms (IQ
 
             <footer class="footbar">
               <span
-                >Đo bằng Node.js perf_hooks.performance.eventLoopUtilization()
-                (QueryPerformanceCounter độ phân giải nano-giây)</span
+                >Measured via Node.js perf_hooks.performance.eventLoopUtilization() (nanosecond
+                QueryPerformanceCounter)</span
               >
-              <span>Trang 07 / 10</span>
+              <span>Slide 07 / 10</span>
             </footer>
           </div>
         </section>
 
         <!-- ===========================================
-             SLIDE 08 — KHI NÀO KHÔNG NÊN DÙNG
+             SLIDE 08 — WHEN NOT TO USE WEB BOT AUTH
              =========================================== -->
         <section class="slide">
           <div class="slide-frame">
             <header class="masthead">
               <div class="masthead-left">
                 <span class="slide-num-pill">08</span>
-                <span class="kicker">Đánh giá phản biện · Tiêu chí 3</span>
+                <span class="kicker">Critical Evaluation · Criterion 3</span>
               </div>
-              <span class="speaker-chip">Trình bày 3 · Trần Đại Hiệp (23120256)</span>
             </header>
 
             <div>
               <h2 class="reveal d1">
-                4 trường hợp <span class="vermilion">KHÔNG NÊN</span> bật Web Bot Auth trực tiếp tại
-                Origin
+                When <span class="vermilion">NOT</span> to Use Web Bot Auth Directly at Your Origin
               </h2>
 
               <div class="grid-2 reveal d2">
                 <div class="panel panel-vermilion">
-                  <span class="eyebrow vermilion">Trường hợp 01 · §5.6 &amp; §6.2</span>
-                  <h3>Tài nguyên tĩnh công khai hoặc đang chịu L7 DDoS</h3>
+                  <span class="eyebrow vermilion">Case 01 · §5.6 &amp; §6.2</span>
+                  <h3>Unthrottled L7 DDoS or Public Static Assets</h3>
                   <p class="kpi-caption" style="font-size: 22px; color: var(--ink-primary)">
-                    Kẻ tấn công bắn ồ ạt chữ ký <code>Ed25519</code> rác sẽ ép Origin tốn
-                    <code>~0.22 ms</code> CPU mỗi request trước khi từ chối. Hãy đẩy bước xác thực
-                    ra <strong>CDN Edge Proxy</strong> hoặc cấp session token ngắn sau request #1.
+                    Attackers flooding invalid <code>Ed25519</code> signatures force your origin to
+                    burn <code>0.221 ms (p50)</code> CPU per hit before rejecting. Offload
+                    verification to an <strong>edge CDN proxy</strong> or issue a session token
+                    after request #1.
                   </p>
                 </div>
 
                 <div class="panel panel-vermilion">
-                  <span class="eyebrow vermilion">Trường hợp 02 · §5.5.2 &amp; §6.3</span>
-                  <h3>Nghiệp vụ đòi hỏi thu hồi khóa tức thì (Instant Revocation)</h3>
+                  <span class="eyebrow vermilion">Case 02 · §5.5.2 &amp; §6.3</span>
+                  <h3>Instant Key Revocation Requirements</h3>
                   <p class="kpi-caption" style="font-size: 22px; color: var(--ink-primary)">
-                    Giao thức <strong>không có kênh thu hồi khóa</strong>. Nếu lộ khóa bí mật của
-                    bot, chữ ký giả mạo vẫn tiếp tục hợp lệ cho tới khi hết
-                    <code>expires</code> hoặc hết hạn <code>max-age</code> của cache JWKS tại các
-                    server.
+                    Web Bot Auth defines <strong>zero revocation channel</strong>. If a bot's
+                    signing key is compromised, forged signatures remain valid until
+                    <code>expires</code> or until every verifier's cached JWKS <code>max-age</code>
+                    TTL lapses.
                   </p>
                 </div>
 
                 <div class="panel panel-vermilion">
-                  <span class="eyebrow vermilion">Trường hợp 03 · §7.1 Quyền riêng tư</span>
-                  <h3>Agent cá nhân cần ẩn danh giữa các Website</h3>
+                  <span class="eyebrow vermilion">Case 03 · §7.1 Privacy</span>
+                  <h3>Privacy-Sensitive Personal Agents</h3>
                   <p class="kpi-caption" style="font-size: 22px; color: var(--ink-primary)">
-                    URL trong <code>Signature-Agent</code> làm lộ danh tính xuyên tên miền ngay cả
-                    khi đã xoay vòng khóa mới. Tuyệt đối không gắn URL định danh cá nhân cho trình
-                    duyệt agent của người dùng cuối.
+                    A <code>Signature-Agent</code> URL links requests across origins even after key
+                    rotation. Never attach user-identifying <code>Signature-Agent</code> directories
+                    to personal user-owned browsing agents.
                   </p>
                 </div>
 
                 <div class="panel panel-vermilion">
-                  <span class="eyebrow vermilion">Trường hợp 04 · §6.7 Bề mặt SSRF</span>
-                  <h3>Chưa triển khai bộ lọc chống SSRF khi tải khóa</h3>
+                  <span class="eyebrow vermilion">Case 04 · §6.7 SSRF Surface</span>
+                  <h3>Without Strict SSRF Bounds on Key Discovery</h3>
                   <p class="kpi-caption" style="font-size: 22px; color: var(--ink-primary)">
-                    Client tự truyền URL <code>Signature-Agent</code>. Nếu server tải thẳng mà không
-                    chặn IP nội bộ/metadata (<code>169.254.169.254</code>, <code>127.0.0.1</code>),
-                    tắt redirect và giới hạn dung lượng JWKS sẽ mở ra <strong>lỗ hổng SSRF</strong>.
+                    Untrusted clients control <code>Signature-Agent</code>. Resolving URLs without
+                    blocking private/metadata IPs (<code>169.254.169.254</code>,
+                    <code>127.0.0.1</code>), redirects, and oversized JWKS turns auth into an
+                    <strong>SSRF vector</strong>.
                   </p>
                 </div>
               </div>
@@ -1226,73 +1241,70 @@ SUMMARY (7 Runs Median): Spoof Reject 20.0% -> 100.0% | Verify p95 +0.380 ms (IQ
 
             <footer class="footbar">
               <span
-                >Dẫn chiếu trực tiếp từ draft-ietf-webbotauth-httpsig-protocol-01 Mục 5.6, 6.2, 6.3,
-                6.7 &amp; 7.1</span
+                >Grounded directly in draft-ietf-webbotauth-httpsig-protocol-01 Sections 5.6, 6.2,
+                6.3, 6.7 &amp; 7.1</span
               >
-              <span>Trang 08 / 10</span>
+              <span>Slide 08 / 10</span>
             </footer>
           </div>
         </section>
 
         <!-- ===========================================
-             SLIDE 09 — GIỚI HẠN PHÉP ĐO & KIỂM CHỨNG AI
+             SLIDE 09 — MEASUREMENT LIMITS & AI-LOG CATCHES
              =========================================== -->
         <section class="slide">
           <div class="slide-frame">
             <header class="masthead">
               <div class="masthead-left">
                 <span class="slide-num-pill">09</span>
-                <span class="kicker">Giới hạn thực nghiệm &amp; Kiểm chứng AI</span>
+                <span class="kicker">Threats to Validity &amp; Verification</span>
               </div>
-              <span class="speaker-chip">Trình bày 3 · Trần Đại Hiệp (23120256)</span>
             </header>
 
             <div>
-              <h2 class="reveal d1">
-                Giới hạn của phép đo &amp; Các lỗi kỹ thuật nhóm bắt được trong AI-LOG.md
-              </h2>
+              <h2 class="reveal d1">Limits of Our Measurement &amp; Defects Caught in AI-LOG.md</h2>
 
               <div class="grid-2 reveal d2">
                 <div class="panel">
-                  <span class="eyebrow amber">Giới hạn của phép đo</span>
-                  <h3>Điều gì sẽ thay đổi trên môi trường Production?</h3>
+                  <span class="eyebrow amber">Measurement Boundaries</span>
+                  <h3>What Would Change in Production</h3>
                   <ul>
                     <li>
-                      <strong>Loopback so với mạng WAN:</strong> Tải JWKS lạnh trên
-                      <code>127.0.0.1</code> chỉ mất <strong>2.822 ms</strong>; qua mạng liên lục
-                      địa (DNS + TLS) sẽ tốn <code>50–250 ms</code> mỗi lần lệch cache.
+                      <strong>Loopback vs. WAN Discovery:</strong> Cold JWKS fetch took
+                      <strong>2.822 ms</strong> over <code>127.0.0.1</code>; cross-region DNS + TLS
+                      adds <code>50–250 ms</code> on cache miss.
                     </li>
                     <li>
-                      <strong>Bộ nhớ Nonce cục bộ:</strong> Cụm nhiều server Origin cần Redis để
-                      chống phát lại nguyên tử, cộng thêm <code>~0.3–1.5 ms</code> RTT mạng nội bộ.
+                      <strong>In-Memory Nonce Store:</strong> Multi-replica origins require a shared
+                      Redis store for atomic replay checks, adding <code>~0.3–1.5 ms</code> RTT.
                     </li>
                     <li>
-                      <strong>Phạm vi GET + Ed25519:</strong> Thuật toán
-                      <code>rsa-pss-sha512</code> tốn CPU hơn, và <code>POST</code> cần băm body qua
-                      RFC 9530 <code>Content-Digest</code>.
+                      <strong>GET + Ed25519 Scope:</strong> <code>rsa-pss-sha512</code> costs higher
+                      CPU, and <code>POST</code> bodies require RFC 9530
+                      <code>Content-Digest</code> buffering.
                     </li>
                   </ul>
                 </div>
 
                 <div class="panel panel-emerald">
-                  <span class="eyebrow emerald">Tiêu chí 6 · Kiểm chứng kết quả AI</span>
-                  <h3>Các lỗi thực tế nhóm phát hiện &amp; sửa lại</h3>
+                  <span class="eyebrow emerald">Criterion 6 · AI Verification</span>
+                  <h3>Real Technical Defects Caught &amp; Fixed</h3>
                   <ul>
                     <li>
-                      <strong>Cập nhật bản nháp tháng 10/2026:</strong> Bác bỏ cú pháp chuỗi trần cũ
-                      của <code>Signature-Agent</code>, chuyển sang kiểu Dictionary chuẩn WG Draft
-                      <code>-01</code>.
+                      <strong>Oct 2026 Draft Evolution:</strong> Caught superseded bare-string
+                      <code>Signature-Agent</code>; implemented WG Draft <code>-01</code> Structured
+                      Dictionary.
                     </li>
                     <li>
-                      <strong>Nhiễu nhịp 15.625 ms trên Windows:</strong> Phát hiện
-                      <code>process.cpuUsage()</code> bị làm tròn theo xung nhịp
-                      <code>1/64 s</code> (nhảy <code>[0%..118%]</code>); đổi sang
-                      <code>eventLoopUtilization()</code> (IQR còn <code>9.7%</code>).
+                      <strong>Windows 15.625 ms CPU Tick Noise:</strong>
+                      <code>process.cpuUsage()</code> quantized to <code>1/64 s</code> ticks
+                      (<code>[0%..118%]</code>); replaced with isolated-worker
+                      <code>eventLoopUtilization()</code> (IQR <code>9.7%</code>).
                     </li>
                     <li>
-                      <strong>Chống đánh tráo đường dẫn &amp; thư viện cũ:</strong> Bắt buộc ký đủ
-                      <code>@method</code> + <code>@path</code> + <code>@query</code> và nâng cấp
-                      ESLint 9 / Actions v4 lên ESLint 10 &amp; v7.
+                      <strong>Cross-Path Replay &amp; Stale Tooling:</strong> Enforced
+                      <code>@method</code> + <code>@path</code> + <code>@query</code> and upgraded
+                      deprecated ESLint 9 / Actions v4 to ESLint 10 &amp; v7.
                     </li>
                   </ul>
                 </div>
@@ -1301,64 +1313,63 @@ SUMMARY (7 Runs Median): Spoof Reject 20.0% -> 100.0% | Verify p95 +0.380 ms (IQ
 
             <footer class="footbar">
               <span
-                >10 bài test tự động kiểm tra RFC 7638 thumbprint, IETF vectors E.2.1–E.2.3, SSRF
-                &amp; cô lập cache (URL, keyid)</span
+                >10 automated tests verify RFC 7638 thumbprints, IETF vectors E.2.1–E.2.3, SSRF
+                &amp; (URL, keyid) isolation</span
               >
-              <span>Trang 09 / 10</span>
+              <span>Slide 09 / 10</span>
             </footer>
           </div>
         </section>
 
         <!-- ===========================================
-             SLIDE 10 — KHUYẾN NGHỊ CUỐI CÙNG & NGUỒN TRÍCH DẪN
+             SLIDE 10 — FINAL RECOMMENDATION & SOURCES
              =========================================== -->
         <section class="slide">
           <div class="slide-frame">
             <header class="masthead">
               <div class="masthead-left">
                 <span class="slide-num-pill">10</span>
-                <span class="kicker">Kết luận &amp; Nguồn chính thống</span>
+                <span class="kicker">Conclusion &amp; Primary Sources</span>
               </div>
-              <span class="speaker-chip">Trình bày 3 · Trần Đại Hiệp (23120256)</span>
             </header>
 
             <div>
               <h2 class="reveal d1">
-                Khuyến nghị: Bật Web Bot Auth tại nơi danh tính mở khóa đặc quyền
+                Recommendation: Use Web Bot Auth Where Identity Unlocks Privilege
               </h2>
 
               <div class="reveal d2" style="margin-bottom: 24px">
                 <table>
                   <thead>
                     <tr>
-                      <th>Bối cảnh triển khai</th>
-                      <th>Chính sách khuyến nghị</th>
-                      <th>Cấu hình kỹ thuật cốt lõi</th>
+                      <th>Origin Scenario</th>
+                      <th>Recommended Policy</th>
+                      <th>Engineering Configuration</th>
                     </tr>
                   </thead>
                   <tbody>
                     <tr>
-                      <td><strong>AI Crawler / API đối tác trên dải IP Cloud</strong></td>
-                      <td class="emerald"><strong>Dùng Web Bot Auth (Ed25519)</strong></td>
+                      <td><strong>AI Crawler / Partner API on Cloud IPs</strong></td>
+                      <td class="emerald"><strong>Adopt Web Bot Auth (Ed25519)</strong></td>
                       <td>
-                        Ký đủ <code>@method</code>, <code>@authority</code>, <code>@path</code>,
-                        <code>@query</code>; <code>expires ≤ 300s</code>; cache JWKS có chặn SSRF
+                        Cover <code>@method</code>, <code>@authority</code>, <code>@path</code>,
+                        <code>@query</code>; <code>expires ≤ 300s</code>; SSRF-safe coalesced JWKS
                       </td>
                     </tr>
                     <tr>
-                      <td><strong>Origin tải cao (&gt; 5,000 req/s) / L7 DDoS</strong></td>
-                      <td class="amber"><strong>Xác thực tại CDN Edge + Session</strong></td>
+                      <td><strong>High-RPS Origin (&gt; 3,400 req/s/core) / L7 DDoS</strong></td>
+                      <td class="amber"><strong>Verify at CDN Edge + Session</strong></td>
                       <td>
-                        Tách gánh nặng <code>+69.7%</code> CPU khỏi Origin; đổi request hợp lệ đầu
-                        tiên lấy session token ngắn hạn
+                        Offload <code>+69.7%</code> CPU overhead from origin; exchange request #1
+                        for bounded session token
                       </td>
                     </tr>
                     <tr>
-                      <td><strong>Tài nguyên tĩnh / Trang công khai phổ thông</strong></td>
-                      <td class="cobalt"><strong>Giữ không ký + Rate Limit</strong></td>
+                      <td><strong>Public Static Assets / Open Pages</strong></td>
+                      <td class="cobalt"><strong>Keep Unsigned + Rate Limit</strong></td>
                       <td>
-                        Tránh tốn <code>+0.380 ms</code> độ trễ p95 &amp; <code>457 bytes</code>
-                        header khi danh tính bot không thay đổi quyền truy cập
+                        Skip <code>+0.380 ms</code> p95 verify cost &amp; <code>457 bytes</code>
+                        headers when bot identity grants nothing
                       </td>
                     </tr>
                   </tbody>
@@ -1367,39 +1378,44 @@ SUMMARY (7 Runs Median): Spoof Reject 20.0% -> 100.0% | Verify p95 +0.380 ms (IQ
 
               <div class="panel reveal d3" style="padding: 22px 28px">
                 <span class="eyebrow cobalt"
-                  >Nguồn tài liệu chính thống (Đã kiểm chứng ngày 2026-11-18)</span
+                  >Primary Official Sources (All Verified 2026-11-18)</span
                 >
                 <p class="kpi-caption" style="font-size: 20px; color: var(--ink-primary)">
                   [1] IETF <strong>RFC 9421</strong> (<em>HTTP Message Signatures</em>, Proposed
-                  Standard, 02/2024) · [2] IETF <code>webbotauth</code> WG
-                  <strong><code>draft-ietf-webbotauth-httpsig-protocol-01</code></strong>
-                  (29/10/2026, hết hạn 05/2027) · [3] IETF <strong>RFC 9651</strong> (09/2024),
+                  Standard, Feb 2024) · [2] IETF <code>webbotauth</code> WG
+                  <strong><code>draft-ietf-webbotauth-httpsig-protocol-01</code></strong> (29 Oct
+                  2026, exp. May 2027) · [3] IETF <strong>RFC 9651</strong> (Sep 2024),
                   <strong>RFC 7638</strong> &amp; <strong>RFC 8037</strong> · [4] Cloudflare
-                  <code>web-bot-auth@0.2.0</code> &amp; tài liệu Node.js <code>v26.13.1</code>
-                  Active LTS.
+                  <code>web-bot-auth@0.2.0</code> &amp; Node.js <code>v26.13.1</code> Active LTS
+                  docs.
                 </p>
               </div>
             </div>
 
             <footer class="footbar">
               <span
-                >Cảm ơn thầy và các bạn! · Chạy lại trong 10 giây: git clone
-                https://github.com/danhuupham/awad-web-bot-auth &amp;&amp; npm run measure</span
+                >Thank you! · Re-run in 10 seconds: git clone
+                https://github.com/danhuupham/awad-web-bot-auth &amp;&amp; cd awad-web-bot-auth
+                &amp;&amp; npm run measure</span
               >
-              <span>Trang 10 / 10</span>
+              <span>Slide 10 / 10</span>
             </footer>
           </div>
         </section>
       </main>
     </div>
 
-    <nav class="deck-controls" aria-label="Điều khiển slide">
-      <button id="prevBtn" type="button" aria-label="Trang trước">← Trước</button>
+    <!-- Floating Navigation Pill (Hidden in PDF Print) -->
+    <nav class="deck-controls" aria-label="Slide controls">
+      <button id="prevBtn" type="button" aria-label="Previous slide">← Prev</button>
       <span id="slideCounter">01 / 10</span>
-      <button id="nextBtn" type="button" aria-label="Trang tiếp">Tiếp →</button>
+      <button id="nextBtn" type="button" aria-label="Next slide">Next →</button>
     </nav>
 
     <script>
+      /* ===========================================
+         SLIDE PRESENTATION & INLINE EDIT CONTROLLER
+         =========================================== */
       class SlidePresentation {
         constructor() {
           this.slides = Array.from(document.querySelectorAll('.slide'));

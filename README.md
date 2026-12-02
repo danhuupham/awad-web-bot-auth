@@ -41,22 +41,22 @@ _(Because runtime `dependencies` are empty, `npm test` and `npm run measure` can
 
 ### Quality Gate Commands (See [`AGENTS.md`](AGENTS.md))
 
-| Command                                   | Purpose                                                                                                    |
-| ----------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
-| `npm run format` / `npm run format:check` | Formats or checks formatting with Prettier `3.10` (`results/` and `slides.pdf` excluded)                   |
-| `npm run lint`                            | Runs ESLint `10` across `src/`, `test/`, and `scripts/`                                                    |
-| `npm run typecheck`                       | Runs TypeScript `7` `tsc --noEmit` (`checkJs: true`, `strict: true`)                                       |
-| `npm test`                                | Runs 10 unit, official IETF Appendix E.2 test-vector, SSRF/cache security, and HTTPS integration tests     |
-| `npm run verify:claims`                   | Verifies every headline metric in `REPORT.md` and `slides/slides.html` matches `results/summary.json`      |
-| `npm run scan`                            | Scans working tree and `git log -p --all` to ensure zero private keys or secrets are committed             |
-| `npm run check`                           | Runs all six synchronous gates (`format:check` → `lint` → `typecheck` → `test` → `scan` → `verify:claims`) |
+| Command                                   | Purpose                                                                                                                         |
+| ----------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| `npm run format` / `npm run format:check` | Formats or checks formatting with Prettier `3.10` (`results/` and `slides.pdf` excluded)                                        |
+| `npm run lint`                            | Runs ESLint `10` across `src/`, `test/`, and `scripts/`                                                                         |
+| `npm run typecheck`                       | Runs TypeScript `7` `tsc --noEmit` (`checkJs: true`, `strict: true`)                                                            |
+| `npm test`                                | Runs 10 unit, official IETF Appendix E.2 test-vector, SSRF/cache security, and HTTPS integration tests                          |
+| `npm run verify:claims`                   | Verifies every headline metric in `REPORT.md`, `slides/slides.html`, and `slides/slides-en.html` matches `results/summary.json` |
+| `npm run scan`                            | Scans working tree and `git log -p --all` to ensure zero private keys or secrets are committed                                  |
+| `npm run check`                           | Runs all six synchronous gates (`format:check` → `lint` → `typecheck` → `test` → `scan` → `verify:claims`)                      |
 
 ---
 
 ## Key Deliverable Files
 
 - [`REPORT.md`](REPORT.md) — Short study report (≤ 3 pages) answering the research question with setup, numbers, trade-offs, limits, and primary IETF/Node.js sources.
-- [`slides.pdf`](slides.pdf) & [`slides-vi.pdf`](slides-vi.pdf) — 10-slide 16:9 presentation decks in English ([`slides/slides.html`](slides/slides.html)) and Vietnamese ([`slides/slides-vi.html`](slides/slides-vi.html)).
-- [`TALK.md`](TALK.md) — Recorded presentation link and 3-member speaking breakdown.
+- [`slides.pdf`](slides.pdf) & [`slides-en.pdf`](slides-en.pdf) — 10-slide 16:9 presentation decks in Vietnamese (primary submission deck, [`slides/slides.html`](slides/slides.html)) and English (backup, [`slides/slides-en.html`](slides/slides-en.html)).
+- [`TALK.md`](TALK.md) — Recorded Vietnamese presentation link and timing outline (presented by Trần Đại Hiệp, `23120256`).
 - [`AI-LOG.md`](AI-LOG.md) — Transparent log of assistant usage, rejected drafts, and technical errors caught by the team.
 - [`SELF_ASSESSMENT_REPORT.md`](SELF_ASSESSMENT_REPORT.md) — Criterion-by-criterion self-assessment with file and log evidence.
