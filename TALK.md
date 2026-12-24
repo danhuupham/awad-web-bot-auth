@@ -6,7 +6,7 @@
 - **Presentation Language:** Vietnamese
 - **Slides:** [`slides.pdf`](slides.pdf) (Vietnamese primary deck · English backup: [`slides-en.pdf`](slides-en.pdf))
 - **Recorded Talk Link (≤ 8 minutes, viewable by anyone with the link):**  
-  `TODO_BEFORE_SUBMISSION: Paste your Unlisted YouTube or shared Google Drive video URL here`
+  [https://youtu.be/9Qnw3yDsQh0](https://youtu.be/9Qnw3yDsQh0)
 
 ---
 

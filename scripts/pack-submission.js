@@ -1,5 +1,6 @@
 import { execSync } from 'node:child_process';
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -32,17 +33,32 @@ if (!match) {
 }
 
 const total = match[1];
-const zipName = `20120450-21120595-23120256_${total}.zip`;
+const folderName = `20120450-21120595-23120256_${total}`;
+const zipName = `${folderName}.zip`;
 const outZipPath = path.join(PARENT_DIR, zipName);
 
 if (fs.existsSync(outZipPath)) {
   fs.unlinkSync(outZipPath);
 }
 
-// Use tar -a -c -f (built into Windows 10/11 & macOS/Linux bsdtar) so hidden .git directory is included cleanly while excluding node_modules
-execSync(`tar -a -c -f "${outZipPath}" --exclude=node_modules -C "${ROOT_DIR}" .`, {
-  stdio: 'inherit'
-});
+// Stage inside a folder matching the zip name so extraction creates a single top-level directory.
+// Use tar -a -c -f (built into Windows 10/11 & macOS/Linux bsdtar) so hidden .git is included cleanly.
+const stageRoot = fs.mkdtempSync(path.join(os.tmpdir(), 'awad-pack-'));
+const stagedRepoDir = path.join(stageRoot, folderName);
+try {
+  fs.cpSync(ROOT_DIR, stagedRepoDir, {
+    recursive: true,
+    filter: (src) => {
+      const rel = path.relative(ROOT_DIR, src);
+      return !rel || !rel.split(path.sep).includes('node_modules');
+    }
+  });
+  execSync(`tar -a -c -f "${outZipPath}" -C "${stageRoot}" "${folderName}"`, {
+    stdio: 'inherit'
+  });
+} finally {
+  fs.rmSync(stageRoot, { recursive: true, force: true });
+}
 
 const sizeKb = (fs.statSync(outZipPath).size / 1024).toFixed(1);
 console.log(`Packed submission archive (including .git): ${outZipPath} (${sizeKb} KB)`);

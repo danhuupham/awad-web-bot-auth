@@ -96,7 +96,7 @@ Question: Compared with User-Agent and IP allowlist checks, what percentage of s
 
 Headline number: Web Bot Auth raises spoofed-bot rejection from 20.0% to 100.0% (+80.0 pp across 7 cold-reset runs; 100.0% valid bots accepted) while adding +0.380 ms to p95 verification latency (0.046 ms -> 0.421 ms, IQR 0.080 ms), +69.7% origin active CPU (+127.0 us/req, IQR 9.7%), and +457 bytes of HTTP headers per signed request.
 
-Talk video: <PASTE_UNLISTED_YOUTUBE_OR_GOOGLE_DRIVE_LINK_HERE>
+Talk video: https://youtu.be/9Qnw3yDsQh0
 GitHub repo: https://github.com/danhuupham/awad-web-bot-auth
 Team: 20120450 - 21120595 - 23120256
 ```
